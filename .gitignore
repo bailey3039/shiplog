@@ -1,0 +1,4 @@
+gnokey-mnemonic.txt
+gnokey-password.txt
+*.key
+.env
