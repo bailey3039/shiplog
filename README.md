@@ -1,6 +1,6 @@
-# ShipLog
+# ShipLedger
 
-**Proof of progress, on-chain.** ShipLog is a Gno.land realm where hackathon
+**Proof of progress, on-chain.** ShipLedger (formerly ShipLog) is a Gno.land realm where hackathon
 teams register a project once and post dated ship updates with proof links
 (commits, deployed realms, demo videos). Anyone can endorse an update once.
 The realm holds no funds — it is a public, append-only ledger of who shipped
